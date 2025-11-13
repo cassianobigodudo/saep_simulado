@@ -1,0 +1,7 @@
+RF (01): O usuário consegue se cadastrar para acessar o sistema
+RF (02): O usuário pode acessar o sistema com seu cadastro
+RF (03): O usuário pode criar um cliente usando seu nome, endereço, email e cpf
+RF (04): O usuário pode criar um novo material na sessão de estoque colocando descrições e a quantidade no estoque
+RF (05): O usuário pode criar uma movimentação de materiais, referenciando o material, o cliente, o usuário que registrou o movimento, a data de retirada ou a data de retorno
+RF (06): O usuário pode editar os dados do material e dos clientes criados
+RF (07): O usuário pode excluir os dados do material e dos clientes criados
